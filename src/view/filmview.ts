@@ -13,6 +13,8 @@ import {
   genresListParams,
   genresLiParams,
   filmAParams,
+  browseCollectionParams,
+  buttonWrapperParams,
 } from "./filmparams";
 import { Creator } from "./../tools/creator";
 
@@ -48,11 +50,14 @@ export class FilmView {
     const year = new Creator(yearParams).getTag();
     const runtime = new Creator(runtimeParams).getTag();
     const filmA = new Creator(filmAParams).getTag();
+    const browseCollection = new Creator(browseCollectionParams).getTag();
+    const buttonWrapper = new Creator(buttonWrapperParams).getTag();
 
-    this.filmCard.append(filmWrapper, bigImg, filmA);
-    filmWrapper.append(filmName, ratingWrapper, overview, info);
+    this.filmCard.append(filmWrapper, bigImg);
+    filmWrapper.append(filmName, ratingWrapper, overview, info, buttonWrapper);
     info.append(ratingWrapper, year, runtime, list);
     ratingWrapper.append(ratingStar, ratingText);
+    buttonWrapper.append(filmA, browseCollection);
 
     console.log(params);
   }

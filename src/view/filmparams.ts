@@ -84,3 +84,15 @@ export const filmAParams = {
   attributes: { href: "" },
   text: "▶view details",
 };
+export const browseCollectionParams = {
+  tagName: "a",
+  classList: [Hero.browseCollection],
+  attributes: { href: "#header" },
+  text: "browse collection ->",
+};
+export const buttonWrapperParams = {
+  tagName: "div",
+  classList: [Hero.buttonWrapper],
+  attributes: {},
+  text: "",
+};

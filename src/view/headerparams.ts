@@ -3,7 +3,7 @@ import listGenres from "../css/listGenres.module.css";
 export const headerParams = {
   tagName: "header",
   classList: ["header"],
-  attributes: {},
+  attributes: { id: "header" },
   text: "",
 };
 export const ulParams = {
