@@ -88,7 +88,7 @@ export const browseCollectionParams = {
   tagName: "a",
   classList: [Hero.browseCollection],
   attributes: { href: "#header" },
-  text: "browse collection ->",
+  text: "back to genres list ->",
 };
 export const buttonWrapperParams = {
   tagName: "div",

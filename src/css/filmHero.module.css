@@ -3,6 +3,21 @@
   height: 100vh;
   position: relative;
   overflow: hidden;
+  padding-top: 40px;
+  margin-top: 40px;
+}
+.hero::before{
+  content: "67676767";
+  display: block;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  height: 100%;
+  z-index: 1000000000000000000000000000000000000000000000001;
+  /* Edit this gradient: https://www.css-gradient.com/?colors=797b77,0e0e0e&gd=dbb&from=css */
+  background: linear-gradient(180deg, #797b7762 0%, #0e0e0e30 100%);
+
 }
 .bigImg {
   position: absolute;
@@ -13,6 +28,8 @@
 .filmName {
   color: #ffffff;
   font-size: 100px;
+  margin-bottom: 40px;
+  text-shadow:3px 3px #141414;
 }
 .filmWrapper {
   position: absolute;
@@ -22,7 +39,6 @@
 }
 
 .filmA {
-
   /* Position relative to hero */
   bottom: 60px;
   left: 30px;
@@ -68,6 +84,8 @@
 }
 .rating_text {
   font-size: medium;
+  text-shadow:3px 3px #141414;
+
 }
 .overview {
   font-size: medium;
@@ -75,31 +93,38 @@
   font-weight: 100;
   font-style: normal;
   color: #ffffff;
+  margin-bottom: 40px;
+  text-shadow: 3px 3px #141414;
 }
 .info {
   display: flex;
-  gap: 5px;
+  gap: 10px;
   font-family: "Bebas Neue", sans-serif;
   font-weight: 100;
   font-style: normal;
   color: #ffffff;
+  margin-bottom: 40px;
+  text-shadow: 3px 3px #141414;
 }
 .year {
   color: #ffffff;
+  text-shadow: 3px 3px #141414;
 }
 .runtime {
   color: #ffffff;
+  text-shadow: 3px 3px git #141414;
 }
 .list {
   display: flex;
-  gap: 5px;
+  gap: 10px;
   list-style: none;
 }
 .li {
   color: #ffffff;
+  text-shadow:3px 3px#141414;
 }
-.browseCollection{
-  background-color: #141414;
+.browseCollection {
+  background-color: 3p x3px#141414;
   color: #ffffff;
   z-index: 100000000000000000000000000000000000000000000000;
   font-size: medium;
@@ -108,15 +133,13 @@
   font-style: normal;
 }
 
-.buttonWrapper{
-
+.buttonWrapper {
   bottom: 60px;
   left: 30px;
   top: auto;
 
   display: flex;
   align-items: center;
-  gap: 5px;
+  gap: 10px;
   z-index: 3;
 }
-
