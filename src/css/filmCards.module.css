@@ -33,7 +33,7 @@
 .filmCard:hover .img {
   transform: scale(1.1);
 }
-.filmCard:hover{
+.filmCard:hover {
   cursor: pointer;
 }
 .filmCard:hover .poster {

@@ -2,7 +2,7 @@ import listGenres from "../css/listGenres.module.css";
 
 export const headerParams = {
   tagName: "header",
-  classList: ["header"],
+  classList: [listGenres.header],
   attributes: { id: "header" },
   text: "",
 };
@@ -31,7 +31,7 @@ export const genreButtonParams = {
 export const searchBarParams = {
   tagName: "input",
   classList: [listGenres.searchBar],
-  attributes: { placeholder: "search ⌕", type: "search" },
+  attributes: { placeholder: "search films ⌕", type: "search" },
   text: "",
 };
 export const formParams = {

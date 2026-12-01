@@ -34,7 +34,7 @@
   position: absolute;
   top: 0;
   left: 0;
-  z-index:10;
+  z-index: 10;
 }
 
 .filmA {
@@ -42,12 +42,10 @@
   bottom: 60px;
   left: 30px;
   top: auto;
-  
 
   display: inline-flex;
   align-items: center;
   gap: 12px;
-
 
   background-color: #c5f536;
   color: #141414;
@@ -66,7 +64,7 @@
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
-.filmA:hover{
+.filmA:hover {
   cursor: pointer;
 }
 
@@ -135,7 +133,7 @@
   font-weight: 100;
   font-style: normal;
 }
-.browseCollection:hover{
+.browseCollection:hover {
   cursor: pointer;
 }
 
