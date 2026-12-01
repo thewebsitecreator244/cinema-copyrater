@@ -28,3 +28,15 @@ export const genreButtonParams = {
   },
   text: "",
 };
+export const searchBarParams = {
+  tagName: "input",
+  classList: [listGenres.searchBar],
+  attributes: { placeholder: "search ⌕", type: "search" },
+  text: "",
+};
+export const formParams = {
+  tagName: "form",
+  classList: [],
+  attributes: {},
+  text: "",
+};

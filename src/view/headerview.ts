@@ -2,21 +2,26 @@ import { Creator } from "../tools/creator";
 import type { genre } from "../types/types";
 
 import {
+  formParams,
   genreButtonParams,
   headerParams,
   liParams,
+  searchBarParams,
   ulParams,
 } from "./headerparams";
 
 export class HeaderView {
   headerElem: HTMLElement;
   genreData: genre[];
+  formElem: HTMLElement | null;
 
   constructor(genres: genre[]) {
     this.headerElem = new Creator(headerParams).getTag();
     this.genreData = genres;
+    this.formElem = null;
 
     this.createMenu();
+    this.createSearchBar();
   }
 
   private createMenu(): void {
@@ -40,5 +45,11 @@ export class HeaderView {
     });
 
     this.headerElem.append(genreList);
+  }
+  private createSearchBar(): void {
+    this.formElem = new Creator(formParams).getTag();
+    const searchBar = new Creator(searchBarParams).getTag();
+    this.formElem.append(searchBar);
+    this.headerElem.append(this.formElem);
   }
 }
